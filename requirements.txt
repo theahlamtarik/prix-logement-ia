@@ -7,3 +7,6 @@ pandas==3.1.1
 numpy==2.5.4
 joblib==1.6.0
 pydantic==2.14.3
+# Dépendance de fastapi figée : opentelemetry-api 1.46.0 (sortie le 04/12/2026) provoque
+# une erreur 500 sur toutes les routes (get_logger() takes 1 positional argument).
+opentelemetry-api==1.45.1
